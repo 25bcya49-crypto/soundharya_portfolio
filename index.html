@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soundarya | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#000;
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  border-bottom:1px solid #ff1493;
+}
+
+header h1{
+  color:#ff1493;
+}
+
+nav a{
+  margin-left:20px;
+  color:#fff;
+  text-decoration:none;
+}
+
+nav a:hover{
+  color:#ff1493;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:90vh;
+  gap:60px;
+  flex-wrap:wrap;
+}
+
+.hero img{
+  width:250px;
+  height:250px;
+  border-radius:50%;
+  border:5px solid #ff1493;
+}
+
+.hero-text h2{
+  font-size:2.5rem;
+  color:#ff1493;
+}
+
+.highlight{
+  color:#ff69b4;
+}
+
+/* SECTIONS */
+section{
+  padding:60px 40px;
+}
+
+.section-title{
+  text-align:center;
+  color:#ff1493;
+  margin-bottom:30px;
+}
+
+/* GRID */
+.skills, .cards, .socials{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:20px;
+}
+
+/* CARDS */
+.tag, .card{
+  border:1px solid #ff1493;
+  padding:15px;
+  text-align:center;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.tag:hover, .card:hover{
+  background:#ff1493;
+  color:#000;
+}
+
+/* ABOUT ANIMATION */
+.about-anim{
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* SOCIAL */
+.socials a{
+  text-decoration:none;
+  color:#fff;
+}
+
+/* CONTACT */
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  max-width:400px;
+  margin:auto;
+}
+
+input, textarea{
+  padding:12px;
+  background:#111;
+  color:#fff;
+  border:1px solid #ff1493;
+  border-radius:5px;
+}
+
+button{
+  padding:12px;
+  background:#ff1493;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover{
+  background:#ff69b4;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  border-top:1px solid #ff1493;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Soundarya</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#social">Social</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<img src="image.jfif.jpeg">
+<div class="hero-text">
+<h2>Hello!! I'm Soundharya</h2>
+<p>I am a <span class="highlight">Web Developer</span>.</p>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="card about-anim">
+<p>I am Soundharya, a creative and passionate web developer who loves designing modern and interactive websites. I enjoy turning ideas into real digital experiences through clean and efficient code. My journey in development started with curiosity and has grown into a strong passion for building user-friendly applications. I constantly explore new technologies to improve my skills and stay updated. I focus on creating responsive and visually appealing designs that enhance user experience. Problem-solving and creativity are my biggest strengths. I believe consistency and dedication are the keys to success. I am always ready to take on new challenges and learn from them. My goal is to become a professional developer and build impactful projects. I strive to make every project better than the last.</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 class="section-title">Skills</h2>
+<div class="skills">
+<div class="tag">HTML</div>
+<div class="tag">CSS</div>
+<div class="tag">JavaScript</div>
+<div class="tag">React</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2 class="section-title">Projects</h2>
+<div class="cards">
+<a href="#" target="_blank" class="card">Portfolio Website</a>
+<a href="#" target="_blank" class="card">E-Commerce Website</a>
+<a href="#" target="_blank" class="card">Weather App</a>
+<a href="#" target="_blank" class="card">Task Manager</a>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2 class="section-title">Education</h2>
+<div class="cards">
+<div class="card">BCA - Kristu Jayanti College</div>
+<div class="card">PU - Commerce</div>
+<div class="card">Schooling - Bangalore</div>
+</div>
+</section>
+
+<!-- SOCIAL -->
+<section id="social">
+<h2 class="section-title">Social Media</h2>
+<div class="socials">
+<a href="https://github.com/" target="_blank" class="card">GitHub</a>
+<a href="https://linkedin.com/" target="_blank" class="card">LinkedIn</a>
+<a href="https://instagram.com/" target="_blank" class="card">Instagram</a>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="section-title">Contact Me</h2>
+
+<form id="contactForm">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="email" id="email" placeholder="Your Email" required>
+<textarea id="message" placeholder="Your Message" required></textarea>
+<button type="submit" id="submitBtn">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Soundarya</p>
+</footer>
+
+<script>
+const form = document.getElementById("contactForm");
+const button = document.getElementById("submitBtn");
+
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+
+  button.innerText = "Sending...";
+
+  const formData = new FormData();
+  formData.append("name", document.getElementById("name").value);
+  formData.append("email", document.getElementById("email").value);
+  formData.append("message", document.getElementById("message").value);
+
+  fetch("https://script.google.com/macros/s/AKfycbxeS5qvAKHgWC8p7276O5lztHaWsnceDYJCl6pn420bNnH6-YVm2ZPkZywM4zlhO0pn/exec", {
+    method: "POST",
+    body: formData
+  })
+  .then(response => response.text())
+  .then(data => {
+    button.innerText = "Send Message";
+    alert("Message Sent ✅");
+    form.reset();
+  })
+  .catch(error => {
+    button.innerText = "Send Message";
+    alert("Error ❌");
+  });
+});
+</script>
+
+</body>
+</html>
